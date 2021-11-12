@@ -8,8 +8,8 @@ Welcome to the CG_TermProject wiki!
   + background: include background images (sky, lava, space..)
   + image: include button images (left, right)
   + js: include libraries used in the term project
-  + models: 
-  + FirstPersonShooter.js: include main functions (first person view, shooting, calculating score, rendering background and objects..)
+  + models: include models used in the term project
+  + FirstPersonShooter.js: include main functions (first person view, shooting, calculating score, rendering objects, mouse events..)
   + index.html: rendering HTML page in browser
   + start-end.js: rendering background
   + style.css: define HTML component's design and style
